@@ -11,7 +11,7 @@ export default function FeatureBanner() {
     {
       icon: <Navigation className="w-7 h-7 text-white" />,
       title: "Per Day — 300 KM",
-      subtitle: "Sedan ₹11/km | Ertiga ₹15/km | Innova ₹18/km",
+      subtitle: "Sedan ₹13/km | Ertiga ₹16/km | Innova ₹18/km",
     },
     {
       icon: <Users className="w-7 h-7 text-white" />,

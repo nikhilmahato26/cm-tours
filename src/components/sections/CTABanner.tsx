@@ -12,7 +12,7 @@ export default function CTABanner() {
           Ready for a Smooth Journey in &amp; Around Bangalore?
         </h2>
         <p className="text-red-100 text-sm sm:text-base mb-8 max-w-2xl mx-auto leading-relaxed">
-          From Bangalore Airport transfers starting at ₹1,500/- to outstation tours at ₹11/km, we provide dependable vehicles for every journey.
+          From Bangalore Airport transfers starting at ₹1,500/- to outstation tours at ₹13/km, we provide dependable vehicles for every journey.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4">

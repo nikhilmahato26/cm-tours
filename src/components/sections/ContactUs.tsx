@@ -187,7 +187,7 @@ export default function ContactUs() {
                       className="w-full px-3 py-2.5 text-xs rounded-xl border border-slate-200 bg-white text-slate-800 focus:outline-none focus:border-[#dc2626]"
                     >
                       <option value="Airport Pickup & Drop (From ₹1,500/-)">Airport Pickup &amp; Drop</option>
-                      <option value="Outstation Cab Service (₹11/km - 300KM)">Outstation Cab Service</option>
+                      <option value="Outstation Cab Service (₹13/km - 300KM)">Outstation Cab Service</option>
                       <option value="Local Cab Service">Local Cab Service</option>
                       <option value="Sedan Rental (4+1)">Sedan Rental</option>
                       <option value="SUV / Innova Crysta Rental">SUV / Innova Crysta Rental</option>

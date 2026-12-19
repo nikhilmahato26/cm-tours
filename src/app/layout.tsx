@@ -15,7 +15,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "CM Tour's & Travels | Reliable Travel & Transport Services in Bangalore",
   description:
-    "CM Tour's & Travels offers reliable travel and transport services in Bangalore. Airport pickup & drop starting from ₹1,500/-, local cab service, outstation cabs from ₹11/km (Per Day 300 KM), Tempo Traveller and luxury bus rental.",
+    "CM Tour's & Travels offers reliable travel and transport services in Bangalore. Airport pickup & drop starting from ₹1,500/-, local cab service, outstation cabs from ₹13/km (Per Day 300 KM), Tempo Traveller and luxury bus rental.",
   keywords: [
     "Travel Agency in Bangalore",
     "Tour and Travels in Bangalore",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "CM Tour's & Travels — Bangalore's Trusted Travel & Transport",
     description:
-      "Airport transfers from ₹1,500/-, Outstation rentals from ₹11/km. Sedans, SUVs, Innova Crysta, Tempo Travellers & Luxury Buses in Bangalore.",
+      "Airport transfers from ₹1,500/-, Outstation rentals from ₹13/km. Sedans, SUVs, Innova Crysta, Tempo Travellers & Luxury Buses in Bangalore.",
     type: "website",
     locale: "en_IN",
     siteName: "CM Tour's & Travels",

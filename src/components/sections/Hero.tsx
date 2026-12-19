@@ -284,11 +284,11 @@ export default function Hero() {
                         </>
                       ) : (
                         <>
-                          <option value="Sedan (₹11/km)">Sedan (₹11/km)</option>
-                          <option value="Ertiga (₹15/km)">Ertiga (₹15/km)</option>
+                          <option value="Sedan (₹13/km)">Sedan (₹13/km)</option>
+                          <option value="Ertiga (₹16/km)">Ertiga (₹16/km)</option>
                           <option value="Innova Crysta (₹18/km)">Innova Crysta (₹18/km)</option>
-                          <option value="Tempo Traveller Non-AC (₹19/km)">TT Non-AC (₹19/km)</option>
-                          <option value="Tempo Traveller AC (₹22/km)">TT AC (₹22/km)</option>
+                          <option value="Tempo Traveller Non-AC (₹21/km)">TT Non-AC (₹21/km)</option>
+                          <option value="Tempo Traveller AC (₹24/km)">TT AC (₹24/km)</option>
                           <option value="Bus (22–50 Seater)">Bus (22–50 Seater)</option>
                         </>
                       )}
@@ -316,7 +316,7 @@ export default function Hero() {
                       : "Per Day — 300 KM Standard Package"}
                   </span>
                   <span className="font-bold text-[#dc2626]">
-                    {activeTab === "airport" ? "From ₹1,500/-" : "From ₹11/km"}
+                    {activeTab === "airport" ? "From ₹1,500/-" : "From ₹13/km"}
                   </span>
                 </div>
 

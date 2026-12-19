@@ -76,7 +76,7 @@ export const outstationPricingList: OutstationPricing[] = [
   {
     vehicle: "Sedan",
     category: "Sedan",
-    rate: "₹11/km",
+    rate: "₹13/km",
     packageNote: "Per Day — 300 KM",
     capacity: "4+1 Seater",
     image: "/images/sedan.jpg",
@@ -85,7 +85,7 @@ export const outstationPricingList: OutstationPricing[] = [
   {
     vehicle: "Ertiga",
     category: "MPV",
-    rate: "₹15/km",
+    rate: "₹16/km",
     packageNote: "Per Day — 300 KM",
     capacity: "5+1 / 6+1 Seater",
     image: "/images/ertiga.jpg",
@@ -103,7 +103,7 @@ export const outstationPricingList: OutstationPricing[] = [
   {
     vehicle: "Tempo Traveller — Non AC",
     category: "Tempo Traveller",
-    rate: "₹19/km",
+    rate: "₹21/km",
     packageNote: "Per Day — 300 KM",
     capacity: "12+1 Seater",
     image: "/images/tempo.jpg",
@@ -112,7 +112,7 @@ export const outstationPricingList: OutstationPricing[] = [
   {
     vehicle: "Tempo Traveller — AC",
     category: "Tempo Traveller",
-    rate: "₹22/km",
+    rate: "₹24/km",
     packageNote: "Per Day — 300 KM",
     capacity: "12+1 Seater",
     image: "/images/tempo.jpg",
@@ -137,7 +137,7 @@ export const fleetList: FleetItem[] = [
     name: "Sedan (Dzire / Etios)",
     category: "Sedan",
     capacity: "4+1 Seater",
-    rateDisplay: "₹11/km (Per Day 300 KM)",
+    rateDisplay: "₹13/km (Per Day 300 KM)",
     description: "Compact, fuel-efficient, and comfortable ride ideal for airport trips, daily office transit, and local city travel in Bangalore.",
     image: "/images/sedan.jpg",
     features: ["4+1 Seater", "Full AC", "Clean Sanitized Interiors", "Spacious Boot Space"],
@@ -147,7 +147,7 @@ export const fleetList: FleetItem[] = [
     name: "Maruti Ertiga MPV",
     category: "MPV",
     capacity: "5+1 / 6+1 Seater",
-    rateDisplay: "₹15/km (Per Day 300 KM)",
+    rateDisplay: "₹16/km (Per Day 300 KM)",
     description: "Versatile and family-friendly MPV that delivers maximum legroom, dual air conditioning, and a smooth journey on city roads and highways.",
     image: "/images/ertiga.jpg",
     features: ["5+1 / 6+1 Seater", "Dual AC", "Foldable 3rd Row", "Luggage Carrier Available"],
@@ -167,7 +167,7 @@ export const fleetList: FleetItem[] = [
     name: "Tempo Traveller (Non-AC)",
     category: "Tempo Traveller",
     capacity: "12+1 Seater",
-    rateDisplay: "₹19/km (Per Day 300 KM)",
+    rateDisplay: "₹21/km (Per Day 300 KM)",
     description: "Cost-effective group travel solution for pilgrimage trips, local group outings, and economical outstation journeys with luggage carrier.",
     image: "/images/tempo.jpg",
     features: ["12+1 Seater", "Wide Gangway", "Rooftop Luggage Carrier", "Curtains & Audio System"],
@@ -177,7 +177,7 @@ export const fleetList: FleetItem[] = [
     name: "Tempo Traveller (AC)",
     category: "Tempo Traveller",
     capacity: "12+1 Seater",
-    rateDisplay: "₹22/km (Per Day 300 KM)",
+    rateDisplay: "₹24/km (Per Day 300 KM)",
     description: "Luxury group traveler equipped with chilled air-conditioning, individual blower vents, push-back executive seating, and LED reading lights.",
     image: "/images/tempo.jpg",
     features: ["12+1 Seater", "Chilled AC Vents", "Push-back Reclining Seats", "Audio & Video System"],
@@ -245,7 +245,7 @@ export const servicesList: ServiceItem[] = [
     shortDesc: "Comfortable intercity trips across Karnataka, Tamil Nadu, and Kerala at transparent per-day rates.",
     iconName: "Navigation",
     tag: "Intercity",
-    badge: "₹11/km",
+    badge: "₹13/km",
   },
   {
     id: "sedan",
@@ -383,7 +383,7 @@ export const faqList = [
   },
   {
     question: "How is the local and outstation pricing calculated?",
-    answer: "Our local and outstation rentals operate on a 'Per Day — 300 KM' minimum package. Rates start at ₹11/km for Sedan, ₹15/km for Ertiga, ₹18/km for Innova Crysta, ₹19/km for Tempo Traveller Non-AC, and ₹22/km for Tempo Traveller AC.",
+    answer: "Our local and outstation rentals operate on a 'Per Day — 300 KM' minimum package. Rates start at ₹13/km for Sedan, ₹16/km for Ertiga, ₹18/km for Innova Crysta, ₹21/km for Tempo Traveller Non-AC, and ₹24/km for Tempo Traveller AC.",
   },
   {
     question: "What seating capacity options are available in your fleet?",
@@ -395,6 +395,6 @@ export const faqList = [
   },
   {
     question: "Do you have both AC and Non-AC options?",
-    answer: "Yes, we provide both AC and Non-AC options for our group travel vehicles like the Tempo Traveller (₹19/km Non-AC and ₹22/km AC) and coach buses.",
+    answer: "Yes, we provide both AC and Non-AC options for our group travel vehicles like the Tempo Traveller (₹21/km Non-AC and ₹24/km AC) and coach buses.",
   },
 ];
